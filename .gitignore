@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+
+# Data artifacts
+data/processed/
+data/interim/
+*.parquet
+*.feather
+data/raw/*
+!data/raw/.gitkeep
+data/raw/**/__MACOSX/
+
+# Environment files
+.env
